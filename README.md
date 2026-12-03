@@ -17,3 +17,5 @@ from an AI agent that was sure it had fixed the bug — it had not.
 The joke lands on the agent's own misplaced confidence: it proudly rewrote the
 login page three times and announced the checkout bug fixed, while the real bug —
 the payment button — kept charging Mrs. Okafor twice since Tuesday.
+
+Run it with Node 22 (`node main.ts`); the output is byte-identical on every run.
